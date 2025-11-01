@@ -33,8 +33,8 @@ This system uses a three-stage pipeline that separates tasks for efficiency:
 
 1.  **Clone this repository:**
     ```bash
-    git clone [your-github-repo-url]
-    cd [your-project-folder-name]
+    git clone [https://github.com/Sowbharaniha/Lost-item-detection.git](https://github.com/Sowbharaniha/Lost-item-detection.git)
+    cd Lost-item-detection
     ```
 2.  **Create and activate a virtual environment:**
     ```bash
